@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>ENT-BEAUTY 2026</title>
+    <style>
+        body { background: #000; color: #fff; font-family: sans-serif; text-align: center; padding-top: 50px; }
+        .box { border: 1px solid #d4af37; padding: 40px; display: inline-block; border-radius: 10px; }
+        button { background: #d4af37; border: none; padding: 15px 30px; font-weight: bold; cursor: pointer; margin-top: 20px; }
+        #result { margin-top: 20px; font-size: 1.2rem; color: #d4af37; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <h1>VISUAL IP STRATEGY</h1>
+        <p>나에게 어울리는 K-뷰티 컨셉은?</p>
+        <button onclick="check()">진단하기</button>
+        <div id="result"></div>
+    </div>
+    <script>
+        function check() {
+            const res = ["💎 실런트 럭셔리", "✨ 글리치 시크", "🌸 K-가든", "🔥 사이버 펑크"];
+            document.getElementById('result').innerText = res[Math.floor(Math.random() * res.length)];
+        }
+    </script>
+</body>
+</html>
